@@ -11,6 +11,8 @@ Installers are on the [Releases](https://github.com/DrOlu/radius/releases) page.
 | `Radius-<version>-arm64.dmg` | macOS on Apple Silicon (M1 and later) |
 | `Radius-<version>.dmg` | macOS on Intel |
 | `Radius Setup <version> x64.exe` | Windows 10 or 11, 64-bit |
+| `Radius-<version>.AppImage` | Linux, 64-bit (x86-64) |
+| `Radius-<version>-arm64.AppImage` | Linux, ARM64 |
 
 ### macOS
 
@@ -41,6 +43,7 @@ npm install
 npm start            # run the app
 npm run dist:mac     # build macOS installers into release/
 npm run dist:win     # build the Windows installer into release/
+npm run dist:linux  # build Linux AppImages into release/
 ```
 
 ## License
