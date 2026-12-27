@@ -9,7 +9,8 @@
     "start": "electron .",
     "dist:mac": "electron-builder --mac --arm64 --x64",
     "dist:win": "electron-builder --win nsis",
-    "dist:linux": "electron-builder --linux AppImage"
+    "dist:linux": "electron-builder --linux AppImage",
+    "icons": "python3 -c \"from PIL import Image; s=Image.open('icons/icon.png').convert('RGBA'); s.save('build/icon.ico',format='ICO',sizes=[(x,x) for x in (16,24,32,48,64,128,256)]); s.resize((1024,1024),Image.LANCZOS).save('build/icon.png')\""
   },
   "devDependencies": {
     "electron": "^33.2.0",

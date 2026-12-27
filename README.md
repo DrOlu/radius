@@ -44,6 +44,7 @@ npm start            # run the app
 npm run dist:mac     # build macOS installers into release/
 npm run dist:win     # build the Windows installer into release/
 npm run dist:linux  # build Linux AppImages into release/
+npm run icons       # regenerate build/ icons from icons/icon.png (Pillow required)
 ```
 
 ## License
