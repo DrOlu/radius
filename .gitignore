@@ -4,3 +4,4 @@ release/
 builder-debug.yml
 .DS_Store
 *.log
+# electron-builder writes generated icons here; sources live in icons/
